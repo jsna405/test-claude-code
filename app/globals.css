@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+:root {
+  /* Backgrounds */
+  --pure-black: #000000;
+  --dark-gray: #1a1a1a;
+  --section-gray: #111111;
+
+  /* Accent */
+  --neon-green: #00ff41;
+
+  /* Text */
+  --white: #ffffff;
+  --gray: #888888;
+  --dark-text-gray: #444444;
+}
+
+@theme inline {
+  /* Custom Colors */
+  --color-pure-black: var(--pure-black);
+  --color-dark-gray: var(--dark-gray);
+  --color-section-gray: var(--section-gray);
+  --color-neon-green: var(--neon-green);
+  --color-white: var(--white);
+  --color-gray: var(--gray);
+  --color-dark-text-gray: var(--dark-text-gray);
+
+  /* Fonts */
+  --font-sans: 'Inter', 'Noto Sans KR', system-ui, sans-serif;
+  --font-logo: 'Syne', system-ui, sans-serif;
+  --font-pretendard: 'Noto Sans KR', system-ui, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--pure-black);
+  color: var(--white);
+  font-family: 'Inter', 'Noto Sans KR', system-ui, sans-serif;
+  cursor: none;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--neon-green);
+  color: var(--pure-black);
+}
